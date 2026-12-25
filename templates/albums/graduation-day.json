@@ -1,0 +1,27 @@
+{
+  "id": "graduation-day",
+  "name": "Graduation Day",
+  "description": "Navy and gold to celebrate a milestone.",
+  "occasions": ["graduation"],
+  "moods": ["modern", "classic"],
+  "tags": ["navy", "gold", "milestone"],
+  "palette": ["#f5f6fa", "#1d2b53", "#d4a72c"],
+  "preferredOrientation": "any",
+  "minPhotos": 10,
+  "maxPhotos": 80,
+  "coverLayout": "cover-split",
+  "innerLayouts": ["three-hero-top", "two-portrait", "two-landscape", "four-grid", "three-hero-left", "single-framed"],
+  "style": {
+    "pageBackground": "#f5f6fa",
+    "textColor": "#1d2b53",
+    "accentColor": "#d4a72c",
+    "headingFont": "Montserrat, system-ui, sans-serif",
+    "bodyFont": "Inter, system-ui, sans-serif",
+    "photoFrame": "line",
+    "frameColor": "#d4a72c",
+    "photoRadius": 0,
+    "photoShadow": false,
+    "decoration": "stripes",
+    "titleAlign": "left"
+  }
+}

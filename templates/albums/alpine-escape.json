@@ -1,0 +1,45 @@
+{
+  "id": "alpine-escape",
+  "name": "Alpine Escape",
+  "description": "Cool, quiet pages for mountains and wide views.",
+  "occasions": [
+    "travel"
+  ],
+  "moods": [
+    "minimal"
+  ],
+  "tags": [
+    "mountains",
+    "nature",
+    "calm"
+  ],
+  "palette": [
+    "#f5f7f8",
+    "#3d5a6c",
+    "#c9d6de"
+  ],
+  "preferredOrientation": "landscape",
+  "minPhotos": 20,
+  "maxPhotos": 200,
+  "coverLayout": "cover-full",
+  "innerLayouts": [
+    "single-full",
+    "two-portrait",
+    "wide-caption",
+    "two-landscape",
+    "three-columns"
+  ],
+  "style": {
+    "pageBackground": "#f5f7f8",
+    "textColor": "#1f2d36",
+    "accentColor": "#3d5a6c",
+    "headingFont": "Raleway, system-ui, sans-serif",
+    "bodyFont": "Inter, system-ui, sans-serif",
+    "photoFrame": "none",
+    "frameColor": "#ffffff",
+    "photoRadius": 0,
+    "photoShadow": false,
+    "decoration": "none",
+    "titleAlign": "left"
+  }
+}

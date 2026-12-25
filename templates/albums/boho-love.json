@@ -1,0 +1,47 @@
+{
+  "id": "boho-love",
+  "name": "Boho Love",
+  "description": "Earthy terracotta and sage with handwritten titles and polaroids.",
+  "occasions": [
+    "wedding"
+  ],
+  "moods": [
+    "playful",
+    "classic"
+  ],
+  "tags": [
+    "boho",
+    "earthy",
+    "handwritten"
+  ],
+  "palette": [
+    "#f6efe6",
+    "#b5734f",
+    "#9aa58a"
+  ],
+  "preferredOrientation": "any",
+  "minPhotos": 20,
+  "maxPhotos": 140,
+  "coverLayout": "cover-framed",
+  "innerLayouts": [
+    "six-landscape",
+    "three-hero-top",
+    "six-grid",
+    "five-mosaic",
+    "four-mosaic",
+    "three-columns"
+  ],
+  "style": {
+    "pageBackground": "#f6efe6",
+    "textColor": "#4d3b2f",
+    "accentColor": "#b5734f",
+    "headingFont": "Caveat, 'Comic Sans MS', cursive",
+    "bodyFont": "Quicksand, Nunito, system-ui, sans-serif",
+    "photoFrame": "polaroid",
+    "frameColor": "#fffdf8",
+    "photoRadius": 0,
+    "photoShadow": true,
+    "decoration": "paper",
+    "titleAlign": "center"
+  }
+}

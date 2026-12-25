@@ -1,0 +1,49 @@
+{
+  "id": "year-in-review",
+  "name": "Year in Review",
+  "description": "Colourful grids to sum up twelve months.",
+  "occasions": [
+    "year",
+    "family",
+    "everyday"
+  ],
+  "moods": [
+    "modern"
+  ],
+  "tags": [
+    "yearbook",
+    "colourful",
+    "grid"
+  ],
+  "palette": [
+    "#ffffff",
+    "#ef476f",
+    "#06d6a0",
+    "#118ab2",
+    "#ffd166"
+  ],
+  "preferredOrientation": "any",
+  "minPhotos": 30,
+  "maxPhotos": 300,
+  "coverLayout": "cover-minimal",
+  "innerLayouts": [
+    "six-grid",
+    "four-mosaic",
+    "four-grid",
+    "six-landscape",
+    "five-mosaic"
+  ],
+  "style": {
+    "pageBackground": "#ffffff",
+    "textColor": "#1b1b1b",
+    "accentColor": "#ef476f",
+    "headingFont": "Montserrat, system-ui, sans-serif",
+    "bodyFont": "Inter, system-ui, sans-serif",
+    "photoFrame": "none",
+    "frameColor": "#ffffff",
+    "photoRadius": 0.6,
+    "photoShadow": false,
+    "decoration": "grid",
+    "titleAlign": "left"
+  }
+}

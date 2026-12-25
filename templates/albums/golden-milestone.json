@@ -1,0 +1,47 @@
+{
+  "id": "golden-milestone",
+  "name": "Golden Milestone",
+  "description": "A refined look for a big round birthday.",
+  "occasions": [
+    "birthday",
+    "anniversary"
+  ],
+  "moods": [
+    "classic"
+  ],
+  "tags": [
+    "gold",
+    "elegant",
+    "milestone"
+  ],
+  "palette": [
+    "#fffaf0",
+    "#c9a227",
+    "#efe2b8"
+  ],
+  "preferredOrientation": "any",
+  "minPhotos": 15,
+  "maxPhotos": 100,
+  "coverLayout": "cover-framed",
+  "innerLayouts": [
+    "four-grid",
+    "single-framed",
+    "two-portrait",
+    "two-landscape",
+    "three-hero-left",
+    "three-hero-top"
+  ],
+  "style": {
+    "pageBackground": "#fffaf0",
+    "textColor": "#3b3222",
+    "accentColor": "#c9a227",
+    "headingFont": "'DM Serif Display', Georgia, serif",
+    "bodyFont": "Lato, system-ui, sans-serif",
+    "photoFrame": "line",
+    "frameColor": "#c9a227",
+    "photoRadius": 0,
+    "photoShadow": false,
+    "decoration": "frame",
+    "titleAlign": "center"
+  }
+}

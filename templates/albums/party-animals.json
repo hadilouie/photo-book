@@ -1,0 +1,47 @@
+{
+  "id": "party-animals",
+  "name": "Little Party Animals",
+  "description": "Cheerful colours and confetti for a kids birthday.",
+  "occasions": [
+    "birthday",
+    "baby"
+  ],
+  "moods": [
+    "playful"
+  ],
+  "tags": [
+    "kids",
+    "colourful",
+    "fun"
+  ],
+  "palette": [
+    "#fff8e7",
+    "#ff9f1c",
+    "#2ec4b6",
+    "#e71d36"
+  ],
+  "preferredOrientation": "any",
+  "minPhotos": 10,
+  "maxPhotos": 80,
+  "coverLayout": "cover-split",
+  "innerLayouts": [
+    "five-mosaic",
+    "six-grid",
+    "four-mosaic",
+    "four-grid",
+    "six-landscape"
+  ],
+  "style": {
+    "pageBackground": "#fff8e7",
+    "textColor": "#3d405b",
+    "accentColor": "#ff9f1c",
+    "headingFont": "Fredoka, Nunito, system-ui, sans-serif",
+    "bodyFont": "Quicksand, Nunito, system-ui, sans-serif",
+    "photoFrame": "border",
+    "frameColor": "#ffffff",
+    "photoRadius": 3,
+    "photoShadow": false,
+    "decoration": "confetti",
+    "titleAlign": "center"
+  }
+}

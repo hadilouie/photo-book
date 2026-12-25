@@ -1,0 +1,47 @@
+{
+  "id": "autumn-leaves",
+  "name": "Autumn Leaves",
+  "description": "Rust and amber tones for golden autumn days.",
+  "occasions": [
+    "holidays",
+    "everyday"
+  ],
+  "moods": [
+    "classic"
+  ],
+  "tags": [
+    "autumn",
+    "warm",
+    "nature"
+  ],
+  "palette": [
+    "#fbf3e8",
+    "#c0612b",
+    "#a3542b",
+    "#e3a33b"
+  ],
+  "preferredOrientation": "any",
+  "minPhotos": 10,
+  "maxPhotos": 120,
+  "coverLayout": "cover-framed",
+  "innerLayouts": [
+    "story",
+    "wide-caption",
+    "duo-mixed",
+    "two-portrait",
+    "three-hero-top"
+  ],
+  "style": {
+    "pageBackground": "#fbf3e8",
+    "textColor": "#4a2e1e",
+    "accentColor": "#c0612b",
+    "headingFont": "'Libre Baskerville', Georgia, serif",
+    "bodyFont": "Nunito, system-ui, sans-serif",
+    "photoFrame": "polaroid",
+    "frameColor": "#fffdf8",
+    "photoRadius": 0,
+    "photoShadow": true,
+    "decoration": "paper",
+    "titleAlign": "center"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "road-trip",
+  "name": "Road Trip",
+  "description": "Retro stripes and warm colours for life on the road.",
+  "occasions": [
+    "travel",
+    "everyday"
+  ],
+  "moods": [
+    "modern",
+    "playful"
+  ],
+  "tags": [
+    "retro",
+    "adventure",
+    "stripes"
+  ],
+  "palette": [
+    "#fbf6ee",
+    "#e4572e",
+    "#f3a712",
+    "#669bbc"
+  ],
+  "preferredOrientation": "landscape",
+  "minPhotos": 20,
+  "maxPhotos": 200,
+  "coverLayout": "cover-split",
+  "innerLayouts": [
+    "five-mosaic",
+    "six-grid",
+    "four-mosaic",
+    "four-grid",
+    "six-landscape"
+  ],
+  "style": {
+    "pageBackground": "#fbf6ee",
+    "textColor": "#29335c",
+    "accentColor": "#e4572e",
+    "headingFont": "Montserrat, system-ui, sans-serif",
+    "bodyFont": "Quicksand, Nunito, system-ui, sans-serif",
+    "photoFrame": "none",
+    "frameColor": "#ffffff",
+    "photoRadius": 0.6,
+    "photoShadow": false,
+    "decoration": "stripes",
+    "titleAlign": "left"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "studio-light",
+  "name": "Studio Light",
+  "description": "Bright gallery pages that let portraits speak.",
+  "occasions": [
+    "portrait"
+  ],
+  "moods": [
+    "minimal"
+  ],
+  "tags": [
+    "gallery",
+    "white",
+    "clean"
+  ],
+  "palette": [
+    "#ffffff",
+    "#999999",
+    "#e5e5e5"
+  ],
+  "preferredOrientation": "portrait",
+  "minPhotos": 8,
+  "maxPhotos": 80,
+  "coverLayout": "cover-portrait",
+  "innerLayouts": [
+    "three-columns",
+    "single-full",
+    "two-portrait",
+    "wide-caption",
+    "two-landscape"
+  ],
+  "style": {
+    "pageBackground": "#ffffff",
+    "textColor": "#222222",
+    "accentColor": "#999999",
+    "headingFont": "Raleway, system-ui, sans-serif",
+    "bodyFont": "Inter, system-ui, sans-serif",
+    "photoFrame": "none",
+    "frameColor": "#ffffff",
+    "photoRadius": 0,
+    "photoShadow": false,
+    "decoration": "none",
+    "titleAlign": "left"
+  }
+}

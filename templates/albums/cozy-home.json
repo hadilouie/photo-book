@@ -1,0 +1,47 @@
+{
+  "id": "cozy-home",
+  "name": "Cozy at Home",
+  "description": "Warm tones and handwritten titles for moments at home.",
+  "occasions": [
+    "family",
+    "everyday"
+  ],
+  "moods": [
+    "classic",
+    "playful"
+  ],
+  "tags": [
+    "warm",
+    "cosy",
+    "handwritten"
+  ],
+  "palette": [
+    "#fdf6ec",
+    "#d08c60",
+    "#f1d9c4"
+  ],
+  "preferredOrientation": "any",
+  "minPhotos": 10,
+  "maxPhotos": 120,
+  "coverLayout": "cover-minimal",
+  "innerLayouts": [
+    "three-hero-top",
+    "story",
+    "wide-caption",
+    "duo-mixed",
+    "two-portrait"
+  ],
+  "style": {
+    "pageBackground": "#fdf6ec",
+    "textColor": "#4b3832",
+    "accentColor": "#d08c60",
+    "headingFont": "Caveat, 'Comic Sans MS', cursive",
+    "bodyFont": "Nunito, system-ui, sans-serif",
+    "photoFrame": "polaroid",
+    "frameColor": "#ffffff",
+    "photoRadius": 0,
+    "photoShadow": true,
+    "decoration": "dots",
+    "titleAlign": "center"
+  }
+}

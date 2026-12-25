@@ -1,0 +1,47 @@
+{
+  "id": "twelve-months",
+  "name": "Twelve Months",
+  "description": "A classic chronicle of your year, month by month.",
+  "occasions": [
+    "year",
+    "family"
+  ],
+  "moods": [
+    "classic"
+  ],
+  "tags": [
+    "yearbook",
+    "classic",
+    "chronicle"
+  ],
+  "palette": [
+    "#f6f1ea",
+    "#3d5a80",
+    "#d6dde6"
+  ],
+  "preferredOrientation": "any",
+  "minPhotos": 30,
+  "maxPhotos": 300,
+  "coverLayout": "cover-framed",
+  "innerLayouts": [
+    "three-hero-left",
+    "three-hero-top",
+    "four-grid",
+    "single-framed",
+    "two-portrait",
+    "two-landscape"
+  ],
+  "style": {
+    "pageBackground": "#f6f1ea",
+    "textColor": "#293241",
+    "accentColor": "#3d5a80",
+    "headingFont": "'Playfair Display', Georgia, serif",
+    "bodyFont": "Lato, system-ui, sans-serif",
+    "photoFrame": "border",
+    "frameColor": "#ffffff",
+    "photoRadius": 0,
+    "photoShadow": true,
+    "decoration": "none",
+    "titleAlign": "center"
+  }
+}

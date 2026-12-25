@@ -1,0 +1,45 @@
+{
+  "id": "film-noir",
+  "name": "Film Noir",
+  "description": "Black pages and a red accent for dramatic portraits.",
+  "occasions": [
+    "portrait"
+  ],
+  "moods": [
+    "modern"
+  ],
+  "tags": [
+    "dark",
+    "cinematic",
+    "dramatic"
+  ],
+  "palette": [
+    "#0d0d0d",
+    "#c0392b",
+    "#333333"
+  ],
+  "preferredOrientation": "portrait",
+  "minPhotos": 8,
+  "maxPhotos": 80,
+  "coverLayout": "cover-portrait",
+  "innerLayouts": [
+    "story",
+    "wide-caption",
+    "duo-mixed",
+    "two-portrait",
+    "three-hero-top"
+  ],
+  "style": {
+    "pageBackground": "#0d0d0d",
+    "textColor": "#eaeaea",
+    "accentColor": "#c0392b",
+    "headingFont": "'DM Serif Display', Georgia, serif",
+    "bodyFont": "Inter, system-ui, sans-serif",
+    "photoFrame": "line",
+    "frameColor": "#444444",
+    "photoRadius": 0,
+    "photoShadow": false,
+    "decoration": "none",
+    "titleAlign": "left"
+  }
+}

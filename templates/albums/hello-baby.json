@@ -1,0 +1,45 @@
+{
+  "id": "hello-baby",
+  "name": "Hello Baby",
+  "description": "Airy, minimal pages in powder blue.",
+  "occasions": [
+    "baby"
+  ],
+  "moods": [
+    "minimal"
+  ],
+  "tags": [
+    "soft",
+    "airy",
+    "blue"
+  ],
+  "palette": [
+    "#fafafa",
+    "#a8c5da",
+    "#dbe7f0"
+  ],
+  "preferredOrientation": "any",
+  "minPhotos": 10,
+  "maxPhotos": 100,
+  "coverLayout": "cover-minimal",
+  "innerLayouts": [
+    "wide-caption",
+    "two-landscape",
+    "three-columns",
+    "single-full",
+    "two-portrait"
+  ],
+  "style": {
+    "pageBackground": "#fafafa",
+    "textColor": "#556270",
+    "accentColor": "#a8c5da",
+    "headingFont": "Quicksand, Nunito, system-ui, sans-serif",
+    "bodyFont": "Quicksand, Nunito, system-ui, sans-serif",
+    "photoFrame": "none",
+    "frameColor": "#ffffff",
+    "photoRadius": 2,
+    "photoShadow": false,
+    "decoration": "none",
+    "titleAlign": "center"
+  }
+}

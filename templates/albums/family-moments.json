@@ -1,0 +1,27 @@
+{
+  "id": "family-moments",
+  "name": "Family Moments",
+  "description": "Warm cream and terracotta tones for everyday family memories.",
+  "occasions": ["family", "everyday"],
+  "moods": ["classic"],
+  "tags": ["warm", "cosy", "home"],
+  "palette": ["#fbf5ee", "#c8664b", "#5b4636"],
+  "preferredOrientation": "any",
+  "minPhotos": 10,
+  "maxPhotos": 150,
+  "coverLayout": "cover-split",
+  "innerLayouts": ["four-grid", "three-hero-left", "three-hero-top", "two-portrait", "six-landscape", "story", "two-landscape", "six-grid"],
+  "style": {
+    "pageBackground": "#fbf5ee",
+    "textColor": "#5b4636",
+    "accentColor": "#c8664b",
+    "headingFont": "'Playfair Display', Georgia, serif",
+    "bodyFont": "Nunito, system-ui, sans-serif",
+    "photoFrame": "border",
+    "frameColor": "#ffffff",
+    "photoRadius": 0.6,
+    "photoShadow": true,
+    "decoration": "none",
+    "titleAlign": "center"
+  }
+}

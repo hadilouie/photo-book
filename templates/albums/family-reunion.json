@@ -1,0 +1,47 @@
+{
+  "id": "family-reunion",
+  "name": "Big Family Reunion",
+  "description": "Bright and clean pages for big gatherings.",
+  "occasions": [
+    "family"
+  ],
+  "moods": [
+    "modern",
+    "playful"
+  ],
+  "tags": [
+    "bright",
+    "gathering",
+    "colourful"
+  ],
+  "palette": [
+    "#ffffff",
+    "#3a86ff",
+    "#ffbe0b",
+    "#fb5607"
+  ],
+  "preferredOrientation": "any",
+  "minPhotos": 20,
+  "maxPhotos": 200,
+  "coverLayout": "cover-split",
+  "innerLayouts": [
+    "four-grid",
+    "six-landscape",
+    "five-mosaic",
+    "six-grid",
+    "four-mosaic"
+  ],
+  "style": {
+    "pageBackground": "#ffffff",
+    "textColor": "#1b1b1e",
+    "accentColor": "#3a86ff",
+    "headingFont": "Montserrat, system-ui, sans-serif",
+    "bodyFont": "Inter, system-ui, sans-serif",
+    "photoFrame": "border",
+    "frameColor": "#ffffff",
+    "photoRadius": 0.8,
+    "photoShadow": true,
+    "decoration": "none",
+    "titleAlign": "left"
+  }
+}

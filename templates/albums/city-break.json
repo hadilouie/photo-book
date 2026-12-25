@@ -1,0 +1,45 @@
+{
+  "id": "city-break",
+  "name": "City Break",
+  "description": "Urban grey and taxi yellow for a weekend in the city.",
+  "occasions": [
+    "travel"
+  ],
+  "moods": [
+    "modern"
+  ],
+  "tags": [
+    "urban",
+    "city",
+    "graphic"
+  ],
+  "palette": [
+    "#f2f2f0",
+    "#f2b705",
+    "#c9c9c4"
+  ],
+  "preferredOrientation": "landscape",
+  "minPhotos": 15,
+  "maxPhotos": 150,
+  "coverLayout": "cover-split",
+  "innerLayouts": [
+    "six-grid",
+    "four-mosaic",
+    "four-grid",
+    "six-landscape",
+    "five-mosaic"
+  ],
+  "style": {
+    "pageBackground": "#f2f2f0",
+    "textColor": "#222222",
+    "accentColor": "#f2b705",
+    "headingFont": "'Josefin Sans', Montserrat, system-ui, sans-serif",
+    "bodyFont": "Inter, system-ui, sans-serif",
+    "photoFrame": "none",
+    "frameColor": "#ffffff",
+    "photoRadius": 0,
+    "photoShadow": false,
+    "decoration": "grid",
+    "titleAlign": "left"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "wanderlust",
+  "name": "Wanderlust",
+  "description": "Wide, airy layouts made for landscapes and long journeys.",
+  "occasions": ["travel"],
+  "moods": ["modern"],
+  "tags": ["adventure", "landscape", "ocean"],
+  "palette": ["#f4f1ea", "#1b6f78", "#e0b97f"],
+  "preferredOrientation": "landscape",
+  "minPhotos": 30,
+  "maxPhotos": 200,
+  "coverLayout": "cover-full",
+  "innerLayouts": ["three-hero-top", "two-landscape", "five-mosaic", "single-full", "six-landscape", "six-grid"],
+  "style": {
+    "pageBackground": "#f4f1ea",
+    "textColor": "#173f44",
+    "accentColor": "#1b6f78",
+    "headingFont": "'Josefin Sans', Montserrat, system-ui, sans-serif",
+    "bodyFont": "Inter, system-ui, sans-serif",
+    "photoFrame": "none",
+    "frameColor": "#ffffff",
+    "photoRadius": 0.8,
+    "photoShadow": false,
+    "decoration": "none",
+    "titleAlign": "left"
+  }
+}

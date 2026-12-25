@@ -1,0 +1,48 @@
+{
+  "id": "love-letters",
+  "name": "Love Letters",
+  "description": "Handwritten notes and polaroids on soft paper.",
+  "occasions": [
+    "anniversary",
+    "wedding"
+  ],
+  "moods": [
+    "playful",
+    "classic"
+  ],
+  "tags": [
+    "handwritten",
+    "romantic",
+    "paper"
+  ],
+  "palette": [
+    "#fff4f0",
+    "#e56b6f",
+    "#f6c6c0"
+  ],
+  "preferredOrientation": "any",
+  "minPhotos": 10,
+  "maxPhotos": 100,
+  "coverLayout": "cover-portrait",
+  "innerLayouts": [
+    "three-columns",
+    "six-landscape",
+    "three-hero-top",
+    "six-grid",
+    "five-mosaic",
+    "four-mosaic"
+  ],
+  "style": {
+    "pageBackground": "#fff4f0",
+    "textColor": "#5a3e3e",
+    "accentColor": "#e56b6f",
+    "headingFont": "Caveat, 'Comic Sans MS', cursive",
+    "bodyFont": "Lato, system-ui, sans-serif",
+    "photoFrame": "polaroid",
+    "frameColor": "#ffffff",
+    "photoRadius": 0,
+    "photoShadow": true,
+    "decoration": "paper",
+    "titleAlign": "center"
+  }
+}

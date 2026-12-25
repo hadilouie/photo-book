@@ -1,0 +1,27 @@
+{
+  "id": "vintage-journey",
+  "name": "Vintage Journey",
+  "description": "Kraft-paper pages and polaroid frames, like a travel scrapbook.",
+  "occasions": ["travel", "everyday"],
+  "moods": ["classic", "playful"],
+  "tags": ["scrapbook", "retro", "polaroid"],
+  "palette": ["#efe4d0", "#7a5230", "#b5835a"],
+  "preferredOrientation": "any",
+  "minPhotos": 15,
+  "maxPhotos": 120,
+  "coverLayout": "cover-framed",
+  "innerLayouts": ["story", "two-landscape", "three-hero-left", "four-grid"],
+  "style": {
+    "pageBackground": "#efe4d0",
+    "textColor": "#4a3320",
+    "accentColor": "#7a5230",
+    "headingFont": "'Cormorant Garamond', Georgia, serif",
+    "bodyFont": "'Cormorant Garamond', Georgia, serif",
+    "photoFrame": "polaroid",
+    "frameColor": "#fffdf8",
+    "photoRadius": 0,
+    "photoShadow": true,
+    "decoration": "paper",
+    "titleAlign": "center"
+  }
+}

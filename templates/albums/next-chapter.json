@@ -1,0 +1,46 @@
+{
+  "id": "next-chapter",
+  "name": "Next Chapter",
+  "description": "Calm teal and lots of white space for a new beginning.",
+  "occasions": [
+    "graduation",
+    "everyday"
+  ],
+  "moods": [
+    "minimal"
+  ],
+  "tags": [
+    "teal",
+    "clean",
+    "fresh"
+  ],
+  "palette": [
+    "#f4f4f4",
+    "#2a9d8f",
+    "#cfe6e2"
+  ],
+  "preferredOrientation": "any",
+  "minPhotos": 10,
+  "maxPhotos": 100,
+  "coverLayout": "cover-minimal",
+  "innerLayouts": [
+    "two-landscape",
+    "three-columns",
+    "single-full",
+    "two-portrait",
+    "wide-caption"
+  ],
+  "style": {
+    "pageBackground": "#f4f4f4",
+    "textColor": "#264653",
+    "accentColor": "#2a9d8f",
+    "headingFont": "Raleway, system-ui, sans-serif",
+    "bodyFont": "Inter, system-ui, sans-serif",
+    "photoFrame": "none",
+    "frameColor": "#ffffff",
+    "photoRadius": 0.5,
+    "photoShadow": false,
+    "decoration": "none",
+    "titleAlign": "left"
+  }
+}

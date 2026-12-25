@@ -1,0 +1,25 @@
+{
+  "name": "photo-book",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "concurrently -k -n api,web -c blue,magenta \"npm run dev -w @photo-book/api\" \"npm run dev -w @photo-book/web\"",
+    "build": "npm run build -w @photo-book/web",
+    "start": "npm run start -w @photo-book/api",
+    "test": "npm run test -w @photo-book/api",
+    "typecheck": "npm run typecheck -w @photo-book/api && npm run typecheck -w @photo-book/web",
+    "db:generate": "npm run db:generate -w @photo-book/api"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2",
+    "typescript": "~5.8.3"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "midnight-vows",
+  "name": "Midnight Vows",
+  "description": "Deep navy pages and gold titles for an evening celebration.",
+  "occasions": [
+    "wedding",
+    "anniversary"
+  ],
+  "moods": [
+    "modern",
+    "minimal"
+  ],
+  "tags": [
+    "dark",
+    "gold",
+    "dramatic"
+  ],
+  "palette": [
+    "#1c2333",
+    "#d6b56d",
+    "#3a4560"
+  ],
+  "preferredOrientation": "any",
+  "minPhotos": 20,
+  "maxPhotos": 120,
+  "coverLayout": "cover-full",
+  "innerLayouts": [
+    "wide-caption",
+    "two-landscape",
+    "three-columns",
+    "single-full",
+    "two-portrait"
+  ],
+  "style": {
+    "pageBackground": "#1c2333",
+    "textColor": "#f3ead8",
+    "accentColor": "#d6b56d",
+    "headingFont": "'Playfair Display', Georgia, serif",
+    "bodyFont": "Montserrat, system-ui, sans-serif",
+    "photoFrame": "none",
+    "frameColor": "#1c2333",
+    "photoRadius": 0,
+    "photoShadow": false,
+    "decoration": "frame",
+    "titleAlign": "center"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "gallery-wall",
+  "name": "Gallery Wall",
+  "description": "Matted prints on a warm grey wall.",
+  "occasions": [
+    "portrait",
+    "family"
+  ],
+  "moods": [
+    "classic"
+  ],
+  "tags": [
+    "gallery",
+    "matted",
+    "warm"
+  ],
+  "palette": [
+    "#ece7df",
+    "#2f2f2f",
+    "#d6cfc3"
+  ],
+  "preferredOrientation": "any",
+  "minPhotos": 10,
+  "maxPhotos": 120,
+  "coverLayout": "cover-framed",
+  "innerLayouts": [
+    "two-landscape",
+    "three-hero-left",
+    "three-hero-top",
+    "four-grid",
+    "single-framed",
+    "two-portrait"
+  ],
+  "style": {
+    "pageBackground": "#ece7df",
+    "textColor": "#2f2f2f",
+    "accentColor": "#2f2f2f",
+    "headingFont": "'Playfair Display', Georgia, serif",
+    "bodyFont": "Lato, system-ui, sans-serif",
+    "photoFrame": "border",
+    "frameColor": "#ffffff",
+    "photoRadius": 0,
+    "photoShadow": true,
+    "decoration": "none",
+    "titleAlign": "center"
+  }
+}

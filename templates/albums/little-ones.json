@@ -1,0 +1,27 @@
+{
+  "id": "little-ones",
+  "name": "Little Ones",
+  "description": "Soft pastels and rounded corners for baby's first year.",
+  "occasions": ["baby", "family"],
+  "moods": ["playful"],
+  "tags": ["pastel", "soft", "cute"],
+  "palette": ["#f3f7fb", "#9ec9e2", "#f5b7c5", "#fbe7a1"],
+  "preferredOrientation": "any",
+  "minPhotos": 10,
+  "maxPhotos": 100,
+  "coverLayout": "cover-framed",
+  "innerLayouts": ["single-framed", "two-portrait", "four-grid", "three-hero-top"],
+  "style": {
+    "pageBackground": "#f3f7fb",
+    "textColor": "#4b5d73",
+    "accentColor": "#f5b7c5",
+    "headingFont": "Fredoka, Nunito, system-ui, sans-serif",
+    "bodyFont": "Nunito, system-ui, sans-serif",
+    "photoFrame": "border",
+    "frameColor": "#ffffff",
+    "photoRadius": 3,
+    "photoShadow": false,
+    "decoration": "dots",
+    "titleAlign": "center"
+  }
+}

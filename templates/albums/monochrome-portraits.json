@@ -1,0 +1,27 @@
+{
+  "id": "monochrome-portraits",
+  "name": "Monochrome Portraits",
+  "description": "Dark gallery pages that put people centre stage.",
+  "occasions": ["portrait", "wedding", "family"],
+  "moods": ["minimal", "modern"],
+  "tags": ["dark", "gallery", "dramatic"],
+  "palette": ["#121212", "#f2f2f2", "#7d7d7d"],
+  "preferredOrientation": "portrait",
+  "minPhotos": 8,
+  "maxPhotos": 80,
+  "coverLayout": "cover-full",
+  "innerLayouts": ["single-full", "two-portrait", "three-hero-left", "two-landscape", "story", "three-hero-top"],
+  "style": {
+    "pageBackground": "#121212",
+    "textColor": "#f2f2f2",
+    "accentColor": "#f2f2f2",
+    "headingFont": "'Cormorant Garamond', Georgia, serif",
+    "bodyFont": "Inter, system-ui, sans-serif",
+    "photoFrame": "none",
+    "frameColor": "#121212",
+    "photoRadius": 0,
+    "photoShadow": false,
+    "decoration": "none",
+    "titleAlign": "center"
+  }
+}

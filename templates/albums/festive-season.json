@@ -1,0 +1,48 @@
+{
+  "id": "festive-season",
+  "name": "Festive Season",
+  "description": "Red, pine green and gold for the holidays.",
+  "occasions": [
+    "holidays",
+    "family"
+  ],
+  "moods": [
+    "playful",
+    "classic"
+  ],
+  "tags": [
+    "christmas",
+    "red",
+    "green"
+  ],
+  "palette": [
+    "#fbf3ea",
+    "#b3202a",
+    "#2f5d3a",
+    "#d4a537"
+  ],
+  "preferredOrientation": "any",
+  "minPhotos": 10,
+  "maxPhotos": 120,
+  "coverLayout": "cover-split",
+  "innerLayouts": [
+    "four-mosaic",
+    "four-grid",
+    "six-landscape",
+    "five-mosaic",
+    "six-grid"
+  ],
+  "style": {
+    "pageBackground": "#fbf3ea",
+    "textColor": "#2d3a2e",
+    "accentColor": "#b3202a",
+    "headingFont": "'DM Serif Display', Georgia, serif",
+    "bodyFont": "Quicksand, Nunito, system-ui, sans-serif",
+    "photoFrame": "border",
+    "frameColor": "#ffffff",
+    "photoRadius": 0.5,
+    "photoShadow": false,
+    "decoration": "stripes",
+    "titleAlign": "center"
+  }
+}

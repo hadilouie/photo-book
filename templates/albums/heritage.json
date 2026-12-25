@@ -1,0 +1,47 @@
+{
+  "id": "heritage",
+  "name": "Heritage",
+  "description": "Sepia tones and old-style type for family history.",
+  "occasions": [
+    "family",
+    "portrait"
+  ],
+  "moods": [
+    "classic"
+  ],
+  "tags": [
+    "vintage",
+    "sepia",
+    "history"
+  ],
+  "palette": [
+    "#efe6d8",
+    "#7b5e3b",
+    "#d4c3a8"
+  ],
+  "preferredOrientation": "any",
+  "minPhotos": 10,
+  "maxPhotos": 150,
+  "coverLayout": "cover-framed",
+  "innerLayouts": [
+    "three-hero-top",
+    "four-grid",
+    "single-framed",
+    "two-portrait",
+    "two-landscape",
+    "three-hero-left"
+  ],
+  "style": {
+    "pageBackground": "#efe6d8",
+    "textColor": "#3d3022",
+    "accentColor": "#7b5e3b",
+    "headingFont": "'Cormorant Garamond', Georgia, serif",
+    "bodyFont": "'Cormorant Garamond', Georgia, serif",
+    "photoFrame": "line",
+    "frameColor": "#7b5e3b",
+    "photoRadius": 0,
+    "photoShadow": false,
+    "decoration": "paper",
+    "titleAlign": "center"
+  }
+}

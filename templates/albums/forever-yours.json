@@ -1,0 +1,47 @@
+{
+  "id": "forever-yours",
+  "name": "Forever Yours",
+  "description": "Deep red and serif type for a love story.",
+  "occasions": [
+    "anniversary",
+    "wedding"
+  ],
+  "moods": [
+    "classic"
+  ],
+  "tags": [
+    "romantic",
+    "red",
+    "love"
+  ],
+  "palette": [
+    "#fbf5f2",
+    "#9e2a2b",
+    "#e8cfc8"
+  ],
+  "preferredOrientation": "any",
+  "minPhotos": 15,
+  "maxPhotos": 120,
+  "coverLayout": "cover-framed",
+  "innerLayouts": [
+    "single-framed",
+    "two-portrait",
+    "two-landscape",
+    "three-hero-left",
+    "three-hero-top",
+    "four-grid"
+  ],
+  "style": {
+    "pageBackground": "#fbf5f2",
+    "textColor": "#3f2a2b",
+    "accentColor": "#9e2a2b",
+    "headingFont": "'DM Serif Display', Georgia, serif",
+    "bodyFont": "Lato, system-ui, sans-serif",
+    "photoFrame": "line",
+    "frameColor": "#9e2a2b",
+    "photoRadius": 0,
+    "photoShadow": false,
+    "decoration": "frame",
+    "titleAlign": "center"
+  }
+}

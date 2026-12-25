@@ -1,0 +1,48 @@
+{
+  "id": "tropical-days",
+  "name": "Tropical Days",
+  "description": "Palm green, coral and mango for island holidays.",
+  "occasions": [
+    "travel",
+    "holidays"
+  ],
+  "moods": [
+    "playful"
+  ],
+  "tags": [
+    "beach",
+    "sunny",
+    "colourful"
+  ],
+  "palette": [
+    "#f2fbf6",
+    "#ff7a59",
+    "#2bb673",
+    "#ffc857"
+  ],
+  "preferredOrientation": "landscape",
+  "minPhotos": 20,
+  "maxPhotos": 200,
+  "coverLayout": "cover-full",
+  "innerLayouts": [
+    "six-grid",
+    "five-mosaic",
+    "four-mosaic",
+    "three-columns",
+    "six-landscape",
+    "three-hero-top"
+  ],
+  "style": {
+    "pageBackground": "#f2fbf6",
+    "textColor": "#1d3c34",
+    "accentColor": "#ff7a59",
+    "headingFont": "Fredoka, Nunito, system-ui, sans-serif",
+    "bodyFont": "Nunito, system-ui, sans-serif",
+    "photoFrame": "border",
+    "frameColor": "#ffffff",
+    "photoRadius": 1.5,
+    "photoShadow": false,
+    "decoration": "none",
+    "titleAlign": "left"
+  }
+}

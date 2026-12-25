@@ -1,0 +1,27 @@
+{
+  "id": "timeless-wedding",
+  "name": "Timeless Wedding",
+  "description": "Ivory pages, gold accents and elegant serif type for your big day.",
+  "occasions": ["wedding"],
+  "moods": ["classic"],
+  "tags": ["elegant", "romantic", "gold"],
+  "palette": ["#f8f4ec", "#c9a96e", "#3a3a3a"],
+  "preferredOrientation": "portrait",
+  "minPhotos": 20,
+  "maxPhotos": 120,
+  "coverLayout": "cover-framed",
+  "innerLayouts": ["single-framed", "two-portrait", "three-hero-left", "two-landscape", "four-grid", "story", "three-hero-top"],
+  "style": {
+    "pageBackground": "#f8f4ec",
+    "textColor": "#3a3a3a",
+    "accentColor": "#c9a96e",
+    "headingFont": "'Playfair Display', Georgia, serif",
+    "bodyFont": "Lato, system-ui, sans-serif",
+    "photoFrame": "line",
+    "frameColor": "#c9a96e",
+    "photoRadius": 0,
+    "photoShadow": false,
+    "decoration": "none",
+    "titleAlign": "center"
+  }
+}

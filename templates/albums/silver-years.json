@@ -1,0 +1,46 @@
+{
+  "id": "silver-years",
+  "name": "Silver Years",
+  "description": "Cool silver tones for a silver anniversary.",
+  "occasions": [
+    "anniversary"
+  ],
+  "moods": [
+    "minimal",
+    "classic"
+  ],
+  "tags": [
+    "silver",
+    "elegant",
+    "calm"
+  ],
+  "palette": [
+    "#f3f4f6",
+    "#8d99ae",
+    "#d9dde4"
+  ],
+  "preferredOrientation": "any",
+  "minPhotos": 15,
+  "maxPhotos": 120,
+  "coverLayout": "cover-minimal",
+  "innerLayouts": [
+    "wide-caption",
+    "duo-mixed",
+    "two-portrait",
+    "three-hero-top",
+    "story"
+  ],
+  "style": {
+    "pageBackground": "#f3f4f6",
+    "textColor": "#2b2d42",
+    "accentColor": "#8d99ae",
+    "headingFont": "'Cormorant Garamond', Georgia, serif",
+    "bodyFont": "Raleway, system-ui, sans-serif",
+    "photoFrame": "border",
+    "frameColor": "#ffffff",
+    "photoRadius": 0,
+    "photoShadow": true,
+    "decoration": "none",
+    "titleAlign": "center"
+  }
+}

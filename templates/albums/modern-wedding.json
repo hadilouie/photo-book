@@ -1,0 +1,27 @@
+{
+  "id": "modern-wedding",
+  "name": "Modern Vows",
+  "description": "Clean white pages and bold full-bleed photos for a contemporary wedding.",
+  "occasions": ["wedding"],
+  "moods": ["minimal", "modern"],
+  "tags": ["clean", "black and white", "bold"],
+  "palette": ["#ffffff", "#111111", "#9a9a9a"],
+  "preferredOrientation": "any",
+  "minPhotos": 15,
+  "maxPhotos": 100,
+  "coverLayout": "cover-full",
+  "innerLayouts": ["single-full", "two-portrait", "two-landscape", "four-grid"],
+  "style": {
+    "pageBackground": "#ffffff",
+    "textColor": "#111111",
+    "accentColor": "#111111",
+    "headingFont": "Montserrat, system-ui, sans-serif",
+    "bodyFont": "Inter, system-ui, sans-serif",
+    "photoFrame": "none",
+    "frameColor": "#ffffff",
+    "photoRadius": 0,
+    "photoShadow": false,
+    "decoration": "none",
+    "titleAlign": "center"
+  }
+}

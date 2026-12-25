@@ -1,0 +1,46 @@
+{
+  "id": "little-explorer",
+  "name": "Little Explorer",
+  "description": "Sage green and simple type for a growing adventurer.",
+  "occasions": [
+    "baby",
+    "family"
+  ],
+  "moods": [
+    "modern"
+  ],
+  "tags": [
+    "sage",
+    "nature",
+    "calm"
+  ],
+  "palette": [
+    "#f3f6f1",
+    "#87a878",
+    "#d5e0cf"
+  ],
+  "preferredOrientation": "any",
+  "minPhotos": 10,
+  "maxPhotos": 120,
+  "coverLayout": "cover-framed",
+  "innerLayouts": [
+    "story",
+    "wide-caption",
+    "duo-mixed",
+    "two-portrait",
+    "three-hero-top"
+  ],
+  "style": {
+    "pageBackground": "#f3f6f1",
+    "textColor": "#3f4a3c",
+    "accentColor": "#87a878",
+    "headingFont": "'Josefin Sans', Montserrat, system-ui, sans-serif",
+    "bodyFont": "Nunito, system-ui, sans-serif",
+    "photoFrame": "border",
+    "frameColor": "#ffffff",
+    "photoRadius": 1.5,
+    "photoShadow": false,
+    "decoration": "grid",
+    "titleAlign": "center"
+  }
+}

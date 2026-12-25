@@ -1,0 +1,46 @@
+{
+  "id": "ivory-lace",
+  "name": "Ivory Lace",
+  "description": "Soft ivory pages with a fine gold mat and delicate serif type.",
+  "occasions": [
+    "wedding"
+  ],
+  "moods": [
+    "classic"
+  ],
+  "tags": [
+    "romantic",
+    "gold",
+    "elegant"
+  ],
+  "palette": [
+    "#fbf8f3",
+    "#b89b72",
+    "#e9dfd0"
+  ],
+  "preferredOrientation": "portrait",
+  "minPhotos": 30,
+  "maxPhotos": 150,
+  "coverLayout": "cover-minimal",
+  "innerLayouts": [
+    "single-framed",
+    "two-portrait",
+    "two-landscape",
+    "three-hero-left",
+    "three-hero-top",
+    "four-grid"
+  ],
+  "style": {
+    "pageBackground": "#fbf8f3",
+    "textColor": "#4a4038",
+    "accentColor": "#b89b72",
+    "headingFont": "'Cormorant Garamond', Georgia, serif",
+    "bodyFont": "Lato, system-ui, sans-serif",
+    "photoFrame": "line",
+    "frameColor": "#b89b72",
+    "photoRadius": 0,
+    "photoShadow": false,
+    "decoration": "frame",
+    "titleAlign": "center"
+  }
+}

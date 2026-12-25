@@ -1,0 +1,46 @@
+{
+  "id": "blush-garden",
+  "name": "Blush Garden",
+  "description": "Blush pink and soft shadows for a garden wedding.",
+  "occasions": [
+    "wedding"
+  ],
+  "moods": [
+    "classic",
+    "playful"
+  ],
+  "tags": [
+    "pastel",
+    "floral",
+    "romantic"
+  ],
+  "palette": [
+    "#fdf3f1",
+    "#d98c8c",
+    "#f1c9c1"
+  ],
+  "preferredOrientation": "any",
+  "minPhotos": 20,
+  "maxPhotos": 120,
+  "coverLayout": "cover-framed",
+  "innerLayouts": [
+    "wide-caption",
+    "duo-mixed",
+    "two-portrait",
+    "three-hero-top",
+    "story"
+  ],
+  "style": {
+    "pageBackground": "#fdf3f1",
+    "textColor": "#5b4141",
+    "accentColor": "#d98c8c",
+    "headingFont": "'DM Serif Display', Georgia, serif",
+    "bodyFont": "Raleway, system-ui, sans-serif",
+    "photoFrame": "border",
+    "frameColor": "#ffffff",
+    "photoRadius": 0.5,
+    "photoShadow": true,
+    "decoration": "none",
+    "titleAlign": "center"
+  }
+}

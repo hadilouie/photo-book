@@ -1,0 +1,47 @@
+{
+  "id": "first-steps",
+  "name": "First Steps",
+  "description": "Pink and mint with playful polaroids for baby milestones.",
+  "occasions": [
+    "baby",
+    "family"
+  ],
+  "moods": [
+    "playful"
+  ],
+  "tags": [
+    "milestones",
+    "pink",
+    "mint"
+  ],
+  "palette": [
+    "#fff6f6",
+    "#ff8fa3",
+    "#9bd0c9"
+  ],
+  "preferredOrientation": "any",
+  "minPhotos": 10,
+  "maxPhotos": 100,
+  "coverLayout": "cover-split",
+  "innerLayouts": [
+    "four-mosaic",
+    "three-columns",
+    "six-landscape",
+    "three-hero-top",
+    "six-grid",
+    "five-mosaic"
+  ],
+  "style": {
+    "pageBackground": "#fff6f6",
+    "textColor": "#5c4b51",
+    "accentColor": "#ff8fa3",
+    "headingFont": "Caveat, 'Comic Sans MS', cursive",
+    "bodyFont": "Quicksand, Nunito, system-ui, sans-serif",
+    "photoFrame": "polaroid",
+    "frameColor": "#ffffff",
+    "photoRadius": 0,
+    "photoShadow": true,
+    "decoration": "confetti",
+    "titleAlign": "center"
+  }
+}

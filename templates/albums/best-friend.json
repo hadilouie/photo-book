@@ -1,0 +1,47 @@
+{
+  "id": "best-friend",
+  "name": "My Best Friend",
+  "description": "Calm, minimal pages for portraits of your pet.",
+  "occasions": [
+    "pets",
+    "portrait"
+  ],
+  "moods": [
+    "minimal",
+    "modern"
+  ],
+  "tags": [
+    "pets",
+    "calm",
+    "portrait"
+  ],
+  "palette": [
+    "#f5f3ef",
+    "#6b705c",
+    "#ddd8cc"
+  ],
+  "preferredOrientation": "any",
+  "minPhotos": 8,
+  "maxPhotos": 100,
+  "coverLayout": "cover-portrait",
+  "innerLayouts": [
+    "wide-caption",
+    "two-landscape",
+    "three-columns",
+    "single-full",
+    "two-portrait"
+  ],
+  "style": {
+    "pageBackground": "#f5f3ef",
+    "textColor": "#2f2f2f",
+    "accentColor": "#6b705c",
+    "headingFont": "'Josefin Sans', Montserrat, system-ui, sans-serif",
+    "bodyFont": "Inter, system-ui, sans-serif",
+    "photoFrame": "none",
+    "frameColor": "#ffffff",
+    "photoRadius": 1,
+    "photoShadow": false,
+    "decoration": "none",
+    "titleAlign": "left"
+  }
+}

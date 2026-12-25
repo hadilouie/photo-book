@@ -1,0 +1,45 @@
+{
+  "id": "passport",
+  "name": "Passport",
+  "description": "Travel-journal pages with stamps of burgundy and teal.",
+  "occasions": [
+    "travel"
+  ],
+  "moods": [
+    "classic"
+  ],
+  "tags": [
+    "journal",
+    "retro",
+    "stamps"
+  ],
+  "palette": [
+    "#f3ead7",
+    "#8c2f39",
+    "#2f4858"
+  ],
+  "preferredOrientation": "any",
+  "minPhotos": 20,
+  "maxPhotos": 150,
+  "coverLayout": "cover-framed",
+  "innerLayouts": [
+    "three-hero-top",
+    "story",
+    "wide-caption",
+    "duo-mixed",
+    "two-portrait"
+  ],
+  "style": {
+    "pageBackground": "#f3ead7",
+    "textColor": "#3e2c23",
+    "accentColor": "#8c2f39",
+    "headingFont": "'Libre Baskerville', Georgia, serif",
+    "bodyFont": "Lato, system-ui, sans-serif",
+    "photoFrame": "polaroid",
+    "frameColor": "#fffdf8",
+    "photoRadius": 0,
+    "photoShadow": true,
+    "decoration": "paper",
+    "titleAlign": "center"
+  }
+}

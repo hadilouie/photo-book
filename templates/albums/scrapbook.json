@@ -1,0 +1,48 @@
+{
+  "id": "scrapbook",
+  "name": "Scrapbook",
+  "description": "Polaroids on grid paper with handwritten notes.",
+  "occasions": [
+    "everyday",
+    "family"
+  ],
+  "moods": [
+    "playful"
+  ],
+  "tags": [
+    "scrapbook",
+    "handwritten",
+    "casual"
+  ],
+  "palette": [
+    "#f7f1e3",
+    "#e07a5f",
+    "#81b29a",
+    "#f2cc8f"
+  ],
+  "preferredOrientation": "any",
+  "minPhotos": 10,
+  "maxPhotos": 150,
+  "coverLayout": "cover-framed",
+  "innerLayouts": [
+    "six-landscape",
+    "three-hero-top",
+    "six-grid",
+    "five-mosaic",
+    "four-mosaic",
+    "three-columns"
+  ],
+  "style": {
+    "pageBackground": "#f7f1e3",
+    "textColor": "#3d405b",
+    "accentColor": "#e07a5f",
+    "headingFont": "Caveat, 'Comic Sans MS', cursive",
+    "bodyFont": "Nunito, system-ui, sans-serif",
+    "photoFrame": "polaroid",
+    "frameColor": "#ffffff",
+    "photoRadius": 0,
+    "photoShadow": true,
+    "decoration": "grid",
+    "titleAlign": "center"
+  }
+}

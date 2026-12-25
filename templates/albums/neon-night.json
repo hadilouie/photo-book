@@ -1,0 +1,48 @@
+{
+  "id": "neon-night",
+  "name": "Neon Night",
+  "description": "Dark pages and neon pink for a night out.",
+  "occasions": [
+    "birthday",
+    "everyday"
+  ],
+  "moods": [
+    "modern",
+    "playful"
+  ],
+  "tags": [
+    "dark",
+    "neon",
+    "party"
+  ],
+  "palette": [
+    "#14121f",
+    "#ff3cac",
+    "#784ba0",
+    "#2b86c5"
+  ],
+  "preferredOrientation": "any",
+  "minPhotos": 10,
+  "maxPhotos": 100,
+  "coverLayout": "cover-full",
+  "innerLayouts": [
+    "six-landscape",
+    "five-mosaic",
+    "six-grid",
+    "four-mosaic",
+    "four-grid"
+  ],
+  "style": {
+    "pageBackground": "#14121f",
+    "textColor": "#f5f3ff",
+    "accentColor": "#ff3cac",
+    "headingFont": "Montserrat, system-ui, sans-serif",
+    "bodyFont": "Inter, system-ui, sans-serif",
+    "photoFrame": "none",
+    "frameColor": "#14121f",
+    "photoRadius": 1,
+    "photoShadow": false,
+    "decoration": "grid",
+    "titleAlign": "left"
+  }
+}

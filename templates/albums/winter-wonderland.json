@@ -1,0 +1,47 @@
+{
+  "id": "winter-wonderland",
+  "name": "Winter Wonderland",
+  "description": "Icy blue pages with a snowfall of dots.",
+  "occasions": [
+    "holidays",
+    "family"
+  ],
+  "moods": [
+    "classic"
+  ],
+  "tags": [
+    "winter",
+    "snow",
+    "blue"
+  ],
+  "palette": [
+    "#f1f6fa",
+    "#5b8fb9",
+    "#cfe0ee"
+  ],
+  "preferredOrientation": "any",
+  "minPhotos": 10,
+  "maxPhotos": 120,
+  "coverLayout": "cover-full",
+  "innerLayouts": [
+    "three-hero-left",
+    "three-hero-top",
+    "four-grid",
+    "single-framed",
+    "two-portrait",
+    "two-landscape"
+  ],
+  "style": {
+    "pageBackground": "#f1f6fa",
+    "textColor": "#22313f",
+    "accentColor": "#5b8fb9",
+    "headingFont": "'Playfair Display', Georgia, serif",
+    "bodyFont": "Nunito, system-ui, sans-serif",
+    "photoFrame": "border",
+    "frameColor": "#ffffff",
+    "photoRadius": 0.5,
+    "photoShadow": true,
+    "decoration": "dots",
+    "titleAlign": "center"
+  }
+}

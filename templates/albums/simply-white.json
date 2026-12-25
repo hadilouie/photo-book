@@ -1,0 +1,46 @@
+{
+  "id": "simply-white",
+  "name": "Simply White",
+  "description": "Pure white pages and nothing in the way of your photos.",
+  "occasions": [
+    "everyday",
+    "travel"
+  ],
+  "moods": [
+    "minimal"
+  ],
+  "tags": [
+    "white",
+    "clean",
+    "simple"
+  ],
+  "palette": [
+    "#ffffff",
+    "#111111",
+    "#e0e0e0"
+  ],
+  "preferredOrientation": "any",
+  "minPhotos": 10,
+  "maxPhotos": 200,
+  "coverLayout": "cover-minimal",
+  "innerLayouts": [
+    "six-grid",
+    "four-mosaic",
+    "four-grid",
+    "six-landscape",
+    "five-mosaic"
+  ],
+  "style": {
+    "pageBackground": "#ffffff",
+    "textColor": "#111111",
+    "accentColor": "#111111",
+    "headingFont": "Inter, system-ui, sans-serif",
+    "bodyFont": "Inter, system-ui, sans-serif",
+    "photoFrame": "none",
+    "frameColor": "#ffffff",
+    "photoRadius": 0,
+    "photoShadow": false,
+    "decoration": "none",
+    "titleAlign": "left"
+  }
+}

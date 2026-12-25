@@ -1,0 +1,27 @@
+{
+  "id": "summer-holiday",
+  "name": "Summer Holiday",
+  "description": "Sunny coral and yellow mosaics for beach days and road trips.",
+  "occasions": ["travel", "family", "everyday"],
+  "moods": ["playful", "modern"],
+  "tags": ["sunny", "beach", "colourful"],
+  "palette": ["#fffaf0", "#ff7f50", "#ffd166", "#06aed5"],
+  "preferredOrientation": "landscape",
+  "minPhotos": 20,
+  "maxPhotos": 200,
+  "coverLayout": "cover-full",
+  "innerLayouts": ["five-mosaic", "six-landscape", "two-landscape", "three-hero-top", "six-grid"],
+  "style": {
+    "pageBackground": "#fffaf0",
+    "textColor": "#33302e",
+    "accentColor": "#ff7f50",
+    "headingFont": "Fredoka, Nunito, system-ui, sans-serif",
+    "bodyFont": "Nunito, system-ui, sans-serif",
+    "photoFrame": "none",
+    "frameColor": "#ffffff",
+    "photoRadius": 1.5,
+    "photoShadow": false,
+    "decoration": "none",
+    "titleAlign": "left"
+  }
+}

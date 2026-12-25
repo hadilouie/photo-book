@@ -1,0 +1,46 @@
+{
+  "id": "roots-branches",
+  "name": "Roots & Branches",
+  "description": "Calm olive green and classic serif for the family story.",
+  "occasions": [
+    "family"
+  ],
+  "moods": [
+    "classic"
+  ],
+  "tags": [
+    "nature",
+    "green",
+    "timeless"
+  ],
+  "palette": [
+    "#f6f4ec",
+    "#5f7a4a",
+    "#d8dcc8"
+  ],
+  "preferredOrientation": "any",
+  "minPhotos": 15,
+  "maxPhotos": 150,
+  "coverLayout": "cover-framed",
+  "innerLayouts": [
+    "two-portrait",
+    "two-landscape",
+    "three-hero-left",
+    "three-hero-top",
+    "four-grid",
+    "single-framed"
+  ],
+  "style": {
+    "pageBackground": "#f6f4ec",
+    "textColor": "#3a3a2c",
+    "accentColor": "#5f7a4a",
+    "headingFont": "'Libre Baskerville', Georgia, serif",
+    "bodyFont": "Nunito, system-ui, sans-serif",
+    "photoFrame": "border",
+    "frameColor": "#ffffff",
+    "photoRadius": 0,
+    "photoShadow": true,
+    "decoration": "none",
+    "titleAlign": "center"
+  }
+}

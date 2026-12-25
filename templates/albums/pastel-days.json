@@ -1,0 +1,46 @@
+{
+  "id": "pastel-days",
+  "name": "Pastel Days",
+  "description": "Lavender, mint and peach for light-hearted moments.",
+  "occasions": [
+    "everyday"
+  ],
+  "moods": [
+    "playful"
+  ],
+  "tags": [
+    "pastel",
+    "soft",
+    "colourful"
+  ],
+  "palette": [
+    "#f8f5ff",
+    "#b8a1e3",
+    "#a8e6cf",
+    "#ffd3b6"
+  ],
+  "preferredOrientation": "any",
+  "minPhotos": 10,
+  "maxPhotos": 120,
+  "coverLayout": "cover-split",
+  "innerLayouts": [
+    "three-hero-top",
+    "story",
+    "wide-caption",
+    "duo-mixed",
+    "two-portrait"
+  ],
+  "style": {
+    "pageBackground": "#f8f5ff",
+    "textColor": "#4a4060",
+    "accentColor": "#b8a1e3",
+    "headingFont": "Quicksand, Nunito, system-ui, sans-serif",
+    "bodyFont": "Quicksand, Nunito, system-ui, sans-serif",
+    "photoFrame": "border",
+    "frameColor": "#ffffff",
+    "photoRadius": 2,
+    "photoShadow": false,
+    "decoration": "dots",
+    "titleAlign": "center"
+  }
+}

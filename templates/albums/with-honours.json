@@ -1,0 +1,46 @@
+{
+  "id": "with-honours",
+  "name": "With Honours",
+  "description": "Burgundy and gold, like a diploma.",
+  "occasions": [
+    "graduation"
+  ],
+  "moods": [
+    "classic"
+  ],
+  "tags": [
+    "academic",
+    "gold",
+    "burgundy"
+  ],
+  "palette": [
+    "#f7f5ef",
+    "#6d1a36",
+    "#c5a46d"
+  ],
+  "preferredOrientation": "any",
+  "minPhotos": 10,
+  "maxPhotos": 100,
+  "coverLayout": "cover-framed",
+  "innerLayouts": [
+    "three-hero-top",
+    "four-grid",
+    "single-framed",
+    "two-portrait",
+    "two-landscape",
+    "three-hero-left"
+  ],
+  "style": {
+    "pageBackground": "#f7f5ef",
+    "textColor": "#2a2a2a",
+    "accentColor": "#6d1a36",
+    "headingFont": "'Libre Baskerville', Georgia, serif",
+    "bodyFont": "Lato, system-ui, sans-serif",
+    "photoFrame": "line",
+    "frameColor": "#c5a46d",
+    "photoRadius": 0,
+    "photoShadow": false,
+    "decoration": "frame",
+    "titleAlign": "center"
+  }
+}

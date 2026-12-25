@@ -1,0 +1,46 @@
+{
+  "id": "class-of",
+  "name": "Class Of",
+  "description": "Bold red and clean type for graduation day.",
+  "occasions": [
+    "graduation",
+    "year"
+  ],
+  "moods": [
+    "modern"
+  ],
+  "tags": [
+    "bold",
+    "school",
+    "red"
+  ],
+  "palette": [
+    "#ffffff",
+    "#c8102e",
+    "#e6e6e6"
+  ],
+  "preferredOrientation": "any",
+  "minPhotos": 10,
+  "maxPhotos": 120,
+  "coverLayout": "cover-full",
+  "innerLayouts": [
+    "six-landscape",
+    "five-mosaic",
+    "six-grid",
+    "four-mosaic",
+    "four-grid"
+  ],
+  "style": {
+    "pageBackground": "#ffffff",
+    "textColor": "#111111",
+    "accentColor": "#c8102e",
+    "headingFont": "Montserrat, system-ui, sans-serif",
+    "bodyFont": "Inter, system-ui, sans-serif",
+    "photoFrame": "none",
+    "frameColor": "#ffffff",
+    "photoRadius": 0,
+    "photoShadow": false,
+    "decoration": "stripes",
+    "titleAlign": "left"
+  }
+}

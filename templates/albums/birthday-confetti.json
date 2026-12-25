@@ -1,0 +1,27 @@
+{
+  "id": "birthday-confetti",
+  "name": "Birthday Confetti",
+  "description": "Bright colours, rounded photos and confetti for a party to remember.",
+  "occasions": ["birthday"],
+  "moods": ["playful"],
+  "tags": ["colourful", "party", "fun"],
+  "palette": ["#fff7e6", "#ff5d8f", "#ffb703", "#3a86ff"],
+  "preferredOrientation": "any",
+  "minPhotos": 10,
+  "maxPhotos": 80,
+  "coverLayout": "cover-split",
+  "innerLayouts": ["four-grid", "five-mosaic", "three-hero-top", "six-grid"],
+  "style": {
+    "pageBackground": "#fff7e6",
+    "textColor": "#2b2d42",
+    "accentColor": "#ff5d8f",
+    "headingFont": "Fredoka, 'Nunito', system-ui, sans-serif",
+    "bodyFont": "Nunito, system-ui, sans-serif",
+    "photoFrame": "border",
+    "frameColor": "#ffffff",
+    "photoRadius": 2,
+    "photoShadow": true,
+    "decoration": "confetti",
+    "titleAlign": "center"
+  }
+}

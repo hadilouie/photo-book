@@ -1,0 +1,185 @@
+[
+  {
+    "id": "cover-full",
+    "name": "Cover · full bleed",
+    "slots": [
+      { "id": "p1", "kind": "photo", "x": 0, "y": 0, "w": 100, "h": 100, "fit": "fill" },
+      { "id": "title", "kind": "text", "role": "title", "x": 0, "y": 74, "w": 100, "h": 14, "band": true },
+      { "id": "subtitle", "kind": "text", "role": "subtitle", "x": 0, "y": 88, "w": 100, "h": 6, "band": true }
+    ]
+  },
+  {
+    "id": "cover-framed",
+    "name": "Cover · framed",
+    "slots": [
+      { "id": "p1", "kind": "photo", "x": 10, "y": 8, "w": 80, "h": 64 },
+      { "id": "title", "kind": "text", "role": "title", "x": 8, "y": 76, "w": 84, "h": 11 },
+      { "id": "subtitle", "kind": "text", "role": "subtitle", "x": 8, "y": 87, "w": 84, "h": 6 }
+    ]
+  },
+  {
+    "id": "cover-split",
+    "name": "Cover · photo top",
+    "slots": [
+      { "id": "p1", "kind": "photo", "x": 0, "y": 0, "w": 100, "h": 64, "fit": "fill" },
+      { "id": "title", "kind": "text", "role": "title", "x": 6, "y": 69, "w": 88, "h": 14 },
+      { "id": "subtitle", "kind": "text", "role": "subtitle", "x": 6, "y": 84, "w": 88, "h": 7 }
+    ]
+  },
+  {
+    "id": "single-full",
+    "name": "One photo · full bleed",
+    "slots": [{ "id": "p1", "kind": "photo", "x": 0, "y": 0, "w": 100, "h": 100, "fit": "fill" }]
+  },
+  {
+    "id": "single-framed",
+    "name": "One photo · framed with caption",
+    "slots": [
+      { "id": "p1", "kind": "photo", "x": 8, "y": 7, "w": 84, "h": 74 },
+      { "id": "caption", "kind": "text", "role": "caption", "x": 8, "y": 84, "w": 84, "h": 9 }
+    ]
+  },
+  {
+    "id": "two-portrait",
+    "name": "Two portraits",
+    "slots": [
+      { "id": "p1", "kind": "photo", "x": 5, "y": 9, "w": 43, "h": 74 },
+      { "id": "p2", "kind": "photo", "x": 52, "y": 9, "w": 43, "h": 74 },
+      { "id": "caption", "kind": "text", "role": "caption", "x": 5, "y": 86, "w": 90, "h": 7 }
+    ]
+  },
+  {
+    "id": "two-landscape",
+    "name": "Two landscapes",
+    "slots": [
+      { "id": "p1", "kind": "photo", "x": 8, "y": 5, "w": 84, "h": 43 },
+      { "id": "p2", "kind": "photo", "x": 8, "y": 52, "w": 84, "h": 43 }
+    ]
+  },
+  {
+    "id": "three-hero-left",
+    "name": "Three · hero left",
+    "slots": [
+      { "id": "p1", "kind": "photo", "x": 4, "y": 4, "w": 56, "h": 92 },
+      { "id": "p2", "kind": "photo", "x": 63, "y": 4, "w": 33, "h": 45 },
+      { "id": "p3", "kind": "photo", "x": 63, "y": 51, "w": 33, "h": 45 }
+    ]
+  },
+  {
+    "id": "three-hero-top",
+    "name": "Three · hero top",
+    "slots": [
+      { "id": "p1", "kind": "photo", "x": 4, "y": 4, "w": 92, "h": 56 },
+      { "id": "p2", "kind": "photo", "x": 4, "y": 63, "w": 45, "h": 33 },
+      { "id": "p3", "kind": "photo", "x": 51, "y": 63, "w": 45, "h": 33 }
+    ]
+  },
+  {
+    "id": "four-grid",
+    "name": "Four · grid",
+    "slots": [
+      { "id": "p1", "kind": "photo", "x": 4, "y": 4, "w": 44, "h": 44 },
+      { "id": "p2", "kind": "photo", "x": 52, "y": 4, "w": 44, "h": 44 },
+      { "id": "p3", "kind": "photo", "x": 4, "y": 52, "w": 44, "h": 44 },
+      { "id": "p4", "kind": "photo", "x": 52, "y": 52, "w": 44, "h": 44 }
+    ]
+  },
+  {
+    "id": "five-mosaic",
+    "name": "Five · mosaic",
+    "slots": [
+      { "id": "p1", "kind": "photo", "x": 4, "y": 4, "w": 60, "h": 45 },
+      { "id": "p2", "kind": "photo", "x": 67, "y": 4, "w": 29, "h": 45 },
+      { "id": "p3", "kind": "photo", "x": 4, "y": 52, "w": 29, "h": 44 },
+      { "id": "p4", "kind": "photo", "x": 36, "y": 52, "w": 28, "h": 44 },
+      { "id": "p5", "kind": "photo", "x": 67, "y": 52, "w": 29, "h": 44 }
+    ]
+  },
+  {
+    "id": "six-grid",
+    "name": "Six · grid",
+    "slots": [
+      { "id": "p1", "kind": "photo", "x": 4, "y": 4, "w": 29, "h": 44 },
+      { "id": "p2", "kind": "photo", "x": 35.5, "y": 4, "w": 29, "h": 44 },
+      { "id": "p3", "kind": "photo", "x": 67, "y": 4, "w": 29, "h": 44 },
+      { "id": "p4", "kind": "photo", "x": 4, "y": 52, "w": 29, "h": 44 },
+      { "id": "p5", "kind": "photo", "x": 35.5, "y": 52, "w": 29, "h": 44 },
+      { "id": "p6", "kind": "photo", "x": 67, "y": 52, "w": 29, "h": 44 }
+    ]
+  },
+  {
+    "id": "six-landscape",
+    "name": "Six · landscape grid",
+    "slots": [
+      { "id": "p1", "kind": "photo", "x": 4, "y": 4, "w": 44, "h": 29 },
+      { "id": "p2", "kind": "photo", "x": 52, "y": 4, "w": 44, "h": 29 },
+      { "id": "p3", "kind": "photo", "x": 4, "y": 35.5, "w": 44, "h": 29 },
+      { "id": "p4", "kind": "photo", "x": 52, "y": 35.5, "w": 44, "h": 29 },
+      { "id": "p5", "kind": "photo", "x": 4, "y": 67, "w": 44, "h": 29 },
+      { "id": "p6", "kind": "photo", "x": 52, "y": 67, "w": 44, "h": 29 }
+    ]
+  },
+  {
+    "id": "story",
+    "name": "Story · photo with text",
+    "slots": [
+      { "id": "p1", "kind": "photo", "x": 4, "y": 4, "w": 56, "h": 92 },
+      { "id": "caption", "kind": "text", "role": "caption", "x": 64, "y": 36, "w": 32, "h": 28 }
+    ]
+  },
+  {
+    "id": "cover-minimal",
+    "name": "Cover · title on top",
+    "slots": [
+      { "id": "title", "kind": "text", "role": "title", "x": 8, "y": 7, "w": 84, "h": 12 },
+      { "id": "subtitle", "kind": "text", "role": "subtitle", "x": 8, "y": 19, "w": 84, "h": 6 },
+      { "id": "p1", "kind": "photo", "x": 10, "y": 29, "w": 80, "h": 63 }
+    ]
+  },
+  {
+    "id": "cover-portrait",
+    "name": "Cover · portrait half",
+    "slots": [
+      { "id": "p1", "kind": "photo", "x": 0, "y": 0, "w": 56, "h": 100, "fit": "fill" },
+      { "id": "title", "kind": "text", "role": "title", "x": 60, "y": 34, "w": 36, "h": 24 },
+      { "id": "subtitle", "kind": "text", "role": "subtitle", "x": 60, "y": 60, "w": 36, "h": 8 }
+    ]
+  },
+  {
+    "id": "three-columns",
+    "name": "Three · columns with caption",
+    "slots": [
+      { "id": "p1", "kind": "photo", "x": 4, "y": 20, "w": 29, "h": 46 },
+      { "id": "p2", "kind": "photo", "x": 35.5, "y": 20, "w": 29, "h": 46 },
+      { "id": "p3", "kind": "photo", "x": 67, "y": 20, "w": 29, "h": 46 },
+      { "id": "caption", "kind": "text", "role": "caption", "x": 4, "y": 72, "w": 92, "h": 8 }
+    ]
+  },
+  {
+    "id": "four-mosaic",
+    "name": "Four · wide hero",
+    "slots": [
+      { "id": "p1", "kind": "photo", "x": 4, "y": 4, "w": 92, "h": 50 },
+      { "id": "p2", "kind": "photo", "x": 4, "y": 57, "w": 29, "h": 39 },
+      { "id": "p3", "kind": "photo", "x": 35.5, "y": 57, "w": 29, "h": 39 },
+      { "id": "p4", "kind": "photo", "x": 67, "y": 57, "w": 29, "h": 39 }
+    ]
+  },
+  {
+    "id": "duo-mixed",
+    "name": "Two · landscape and portrait",
+    "slots": [
+      { "id": "p1", "kind": "photo", "x": 4, "y": 24, "w": 58, "h": 44 },
+      { "id": "p2", "kind": "photo", "x": 66, "y": 14, "w": 30, "h": 46 },
+      { "id": "caption", "kind": "text", "role": "caption", "x": 4, "y": 72, "w": 58, "h": 10 }
+    ]
+  },
+  {
+    "id": "wide-caption",
+    "name": "One wide photo with caption",
+    "slots": [
+      { "id": "p1", "kind": "photo", "x": 4, "y": 4, "w": 92, "h": 66 },
+      { "id": "caption", "kind": "text", "role": "caption", "x": 4, "y": 74, "w": 92, "h": 12 }
+    ]
+  }
+]
